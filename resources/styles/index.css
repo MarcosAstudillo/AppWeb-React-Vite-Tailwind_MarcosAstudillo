@@ -1,0 +1,63 @@
+@theme {
+
+--text-50: hsl(60, 8%, 95%);
+--text-100: hsl(72, 10%, 90%);
+--text-200: hsl(78, 10%, 80%);
+--text-300: hsl(74, 8%, 70%);
+--text-400: hsl(73, 9%, 60%);
+--text-500: hsl(76, 9%, 50%);
+--text-600: hsl(73, 9%, 40%);
+--text-700: hsl(74, 8%, 30%);
+--text-800: hsl(78, 10%, 20%);
+--text-900: hsl(72, 10%, 10%);
+--text-950: hsl(90, 8%, 5%);
+
+--background-50: hsl(28, 60%, 95%);
+--background-100: hsl(27, 61%, 90%);
+--background-200: hsl(28, 61%, 80%);
+--background-300: hsl(28, 59%, 70%);
+--background-400: hsl(28, 60%, 60%);
+--background-500: hsl(28, 60%, 50%);
+--background-600: hsl(28, 60%, 40%);
+--background-700: hsl(28, 59%, 30%);
+--background-800: hsl(28, 61%, 20%);
+--background-900: hsl(27, 61%, 10%);
+--background-950: hsl(28, 60%, 5%);
+
+--primary-50: hsl(170, 23%, 95%);
+--primary-100: hsl(164, 22%, 90%);
+--primary-200: hsl(166, 22%, 80%);
+--primary-300: hsl(165, 22%, 70%);
+--primary-400: hsl(165, 22%, 60%);
+--primary-500: hsl(165, 22%, 50%);
+--primary-600: hsl(165, 22%, 40%);
+--primary-700: hsl(165, 22%, 30%);
+--primary-800: hsl(166, 22%, 20%);
+--primary-900: hsl(164, 22%, 10%);
+--primary-950: hsl(160, 23%, 5%);
+
+--secondary-50: hsl(26, 28%, 95%);
+--secondary-100: hsl(32, 25%, 90%);
+--secondary-200: hsl(30, 27%, 80%);
+--secondary-300: hsl(31, 27%, 70%);
+--secondary-400: hsl(30, 27%, 60%);
+--secondary-500: hsl(30, 27%, 50%);
+--secondary-600: hsl(30, 27%, 40%);
+--secondary-700: hsl(31, 27%, 30%);
+--secondary-800: hsl(30, 27%, 20%);
+--secondary-900: hsl(32, 25%, 10%);
+--secondary-950: hsl(34, 28%, 5%);
+
+--accent-50: hsl(351, 84%, 95%);
+--accent-100: hsl(350, 80%, 90%);
+--accent-200: hsl(350, 82%, 80%);
+--accent-300: hsl(350, 82%, 70%);
+--accent-400: hsl(350, 82%, 60%);
+--accent-500: hsl(350, 82%, 50%);
+--accent-600: hsl(350, 82%, 40%);
+--accent-700: hsl(350, 82%, 30%);
+--accent-800: hsl(350, 82%, 20%);
+--accent-900: hsl(350, 80%, 10%);
+--accent-950: hsl(349, 84%, 5%);
+
+}
