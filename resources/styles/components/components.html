@@ -1,16 +1,364 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
     <script src="https://cdn.jsdelivr.net/npm/tailwindcss/browser@4"></script>
+
+    <style type="text/tailwindcss">
+
+        @theme {
+
+--color-text-50: hsl(60, 8%, 95%);
+--color-text-100: hsl(72, 10%, 90%);
+--color-text-200: hsl(78, 10%, 80%);
+--color-text-300: hsl(74, 8%, 70%);
+--color-text-400: hsl(73, 9%, 60%);
+--color-text-500: hsl(76, 9%, 50%);
+--color-text-600: hsl(73, 9%, 40%);
+--color-text-700: hsl(74, 8%, 30%);
+--color-text-800: hsl(78, 10%, 20%);
+--color-text-900: hsl(72, 10%, 10%);
+--color-text-950: hsl(90, 8%, 5%);
+
+--color-background-50: hsl(28, 60%, 95%);
+--color-background-100: hsl(27, 61%, 90%);
+--color-background-200: hsl(28, 61%, 80%);
+--color-background-300: hsl(28, 59%, 70%);
+--color-background-400: hsl(28, 60%, 60%);
+--color-background-500: hsl(28, 60%, 50%);
+--color-background-600: hsl(28, 60%, 40%);
+--color-background-700: hsl(28, 59%, 30%);
+--color-background-800: hsl(28, 61%, 20%);
+--color-background-900: hsl(27, 61%, 10%);
+--color-background-950: hsl(28, 60%, 5%);
+
+--color-primary-50: hsl(170, 23%, 95%);
+--color-primary-100: hsl(164, 22%, 90%);
+--color-primary-200: hsl(166, 22%, 80%);
+--color-primary-300: hsl(165, 22%, 70%);
+--color-primary-400: hsl(165, 22%, 60%);
+--color-primary-500: hsl(165, 22%, 50%);
+--color-primary-600: hsl(165, 22%, 40%);
+--color-primary-700: hsl(165, 22%, 30%);
+--color-primary-800: hsl(166, 22%, 20%);
+--color-primary-900: hsl(164, 22%, 10%);
+--color-primary-950: hsl(160, 23%, 5%);
+
+--color-secondary-50: hsl(26, 28%, 95%);
+--color-secondary-100: hsl(32, 25%, 90%);
+--color-secondary-200: hsl(30, 27%, 80%);
+--color-secondary-300: hsl(31, 27%, 70%);
+--color-secondary-400: hsl(30, 27%, 60%);
+--color-secondary-500: hsl(30, 27%, 50%);
+--color-secondary-600: hsl(30, 27%, 40%);
+--color-secondary-700: hsl(31, 27%, 30%);
+--color-secondary-800: hsl(30, 27%, 20%);
+--color-secondary-900: hsl(32, 25%, 10%);
+--color-secondary-950: hsl(34, 28%, 5%);
+
+--color-accent-50: hsl(351, 84%, 95%);
+--color-accent-100: hsl(350, 80%, 90%);
+--color-accent-200: hsl(350, 82%, 80%);
+--color-accent-300: hsl(350, 82%, 70%);
+--color-accent-400: hsl(350, 82%, 60%);
+--color-accent-500: hsl(350, 82%, 50%);
+--color-accent-600: hsl(350, 82%, 40%);
+--color-accent-700: hsl(350, 82%, 30%);
+--color-accent-800: hsl(350, 82%, 20%);
+--color-accent-900: hsl(350, 80%, 10%);
+--color-accent-950: hsl(349, 84%, 5%);
+
+
+--color-deny-50: hsl(358, 100%, 95%);
+--color-deny-100: hsl(358, 100%, 90%);
+--color-deny-200: hsl(358, 100%, 80%);
+--color-deny-300: hsl(358, 100%, 70%);
+--color-deny-400: hsl(358, 100%, 60%);
+--color-deny-500: hsl(358, 100%, 50%);
+--color-deny-600: hsl(358, 100%, 40%);
+--color-deny-700: hsl(358, 100%, 30%);
+--color-deny-800: hsl(358, 100%, 20%);
+--color-deny-900: hsl(358, 100%, 10%);
+--color-deny-950: hsl(358, 100%, 5%);
+
+--color-warning-50: hsl(42, 100%, 95%);
+--color-warning-100: hsl(42, 100%, 90%);
+--color-warning-200: hsl(42, 100%, 80%);
+--color-warning-300: hsl(42, 100%, 70%);
+--color-warning-400: hsl(42, 100%, 60%);
+--color-warning-500: hsl(42, 100%, 50%);
+--color-warning-600: hsl(42, 100%, 40%);
+--color-warning-700: hsl(42, 100%, 30%);
+--color-warning-800: hsl(42, 100%, 20%);
+--color-warning-900: hsl(42, 100%, 10%);
+--color-warning-950: hsl(42, 100%, 5%);
+
+--color-success-50: hsl(147, 69%, 95%);
+--color-success-100: hsl(147, 69%, 90%);
+--color-success-200: hsl(147, 69%, 80%);
+--color-success-300: hsl(147, 69%, 70%);
+--color-success-400: hsl(147, 69%, 60%);
+--color-success-500: hsl(147, 69%, 50%);
+--color-success-600: hsl(147, 69%, 40%);
+--color-success-700: hsl(147, 69%, 30%);
+--color-success-800: hsl(147, 69%, 20%);
+--color-success-900: hsl(147, 69%, 10%);
+--color-success-950: hsl(147, 69%, 5%);
+
+--font-heading: "carter one", ui-sans-serif, system-ui, sans-serif;
+--font-body: "alan sans", system-ui, sans-serif;
+
+--radius-modal: 0.8rem;
+--radius-card: 0.6rem;
+
+--spacing-card: 1.5rem;
+
+--shadow-card: 0 10px 25px -5px rgb(15 23 42 / 0.08);
+
+
+--animate-pulse-vivid: vivid-pulse 1.5s ease-in-out infinite;
+@keyframes vivid-pulse {
+  0%, 100% { opacity: 1; transform: scale(1.1) }
+  50% { opacity: 0.5; transform: scale(1) }
+  100% { opacity: 1; transform: scale(1.1) }
+}
+
+
+}
+
+@font-face {
+font-family: "Carter One";
+font-style: normal;
+font-weight: 400, 700;
+font-display: swap;
+src: url("../assets/fonts/CarterOne-Regular.ttf") format("ttf");
+
+}
+
+
+@font-face {
+font-family: "Alan Sans";
+font-style: normal;
+font-weight: 400,700;
+font-display: swap;
+src: url("../assets/fonts/Alan_Sans-Regular.ttf") format("ttf");
+}
+    </style>
+
 </head>
+
 <body>
-    <button type="button" class="text-secundary-500 text-white bg-brand box-border border border-transparent hover:bg-brand-strong focus:ring-4 focus:ring-brand-medium shadow-xs font-medium leading-5 rounded-full text-sm px-4 py-2.5 focus:outline-none">Default</button>
-    <button type="button" class="text-body bg-neutral-secondary-medium box-border border border-default-medium hover:bg-neutral-tertiary-medium hover:text-heading focus:ring-4 focus:ring-neutral-tertiary shadow-xs font-medium leading-5 rounded-full text-sm px-4 py-2.5 focus:outline-none">Secondary</button>
-    <button type="button" class="text-white bg-success box-border border border-transparent hover:bg-success-strong focus:ring-4 focus:ring-success-medium shadow-xs font-medium leading-5 rounded-full text-sm px-4 py-2.5 focus:outline-none">Success</button>
-    <button type="button" class="text-white bg-danger box-border border border-transparent hover:bg-danger-strong focus:ring-4 focus:ring-danger-medium shadow-xs font-medium leading-5 rounded-full text-sm px-4 py-2.5 focus:outline-none">Danger</button>
-    <button type="button" class="text-white bg-warning box-border border border-transparent hover:bg-warning-strong focus:ring-4 focus:ring-warning-medium shadow-xs font-medium leading-5 rounded-full text-sm px-4 py-2.5 focus:outline-none">Warning</button>
+
+    <section>
+        <h1>BOTONES:</h1>
+<button type="button"
+        class="bg-primary-600 text-text-50 box-border border border-transparent hover:bg-primary-700 focus:ring-4 focus:ring-primary-300 shadow-xs font-medium leading-5 rounded-full text-sm px-4 py-2.5 focus:outline-none">Default</button>
+    <button type="button"
+        class="bg-background-100 text-text-800 box-border border border-background-300 hover:bg-background-200 focus:ring-4 focus:ring-background-300 shadow-xs font-medium leading-5 rounded-full text-sm px-4 py-2.5 focus:outline-none">Secondary</button>
+    <button type="button"
+        class="bg-success-600 text-text-50 box-border border border-transparent hover:bg-success-700 focus:ring-4 focus:ring-success-300 shadow-xs font-medium leading-5 rounded-full text-sm px-4 py-2.5 focus:outline-none">Success</button>
+    <button type="button"
+        class="bg-deny-600 text-text-50 box-border border border-transparent hover:bg-deny-700 focus:ring-4 focus:ring-deny-300 shadow-xs font-medium leading-5 rounded-full text-sm px-4 py-2.5 focus:outline-none">Danger</button>
+    <button type="button"
+        class="bg-warning-500 text-text-900 box-border border border-transparent hover:bg-warning-600 focus:ring-4 focus:ring-warning-300 shadow-xs font-medium leading-5 rounded-full text-sm px-4 py-2.5 focus:outline-none">Warning</button>
+
+    </section>
+
+    <section>
+        <h1>Notificaciones</h1>
+        
+
+<div id="toast-danger" class="w-full max-w-xs p-4 mb-4 text-sm text-fg-danger-strong rounded-base bg-danger-soft border border-danger-subtle" role="alert">
+    <h3 class="font-semibold">Whoops! Something went wrong</h3>
+    <div class="mt-2 mb-4">
+        The file format is not supported. Please upload a valid file type <span class="font-medium">(PDF, JPG, PNG)</span>.
+    </div>
+    <div class="flex items-center space-x-3">
+        <button type="button" class="inline-flex items-center text-white bg-danger box-border border border-transparent hover:bg-danger-strong focus:ring-4 focus:ring-danger-medium shadow-xs font-medium leading-5 rounded-base text-xs px-3 py-1.5 focus:outline-none">
+            <svg class="w-3.5 h-3.5 me-1.5" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" viewBox="0 0 24 24"><path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 5v9m-5 0H5a1 1 0 0 0-1 1v4a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-4a1 1 0 0 0-1-1h-2M8 9l4-5 4 5m1 8h.01"/></svg>
+            Try again
+        </button>
+        <button type="button" data-dismiss-target="#toast-danger" class="inline-flex items-center text-fg-danger bg-transparent box-border border border-danger hover:bg-danger-strong hover:border-danger-strong hover:text-white focus:ring-4 focus:ring-danger-medium shadow-xs font-medium leading-5 rounded-base text-xs px-3 py-1.5 focus:outline-none">
+            Close
+        </button>
+    </div>
+</div>
+
+
+
+<div id="toast-warning" class="w-full max-w-md p-4 mb-4 text-sm text-fg-warning rounded-base bg-warning-soft border border-warning-subtle" role="alert">
+  <div class="flex items-center justify-between">
+    <div class="flex items-center">
+      <svg class="w-4 h-4 shrink-0 me-2" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" viewBox="0 0 24 24"><path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 11h2v5m-2 0h4m-2.592-8.5h.01M21 12a9 9 0 1 1-18 0 9 9 0 0 1 18 0Z"/></svg>
+      <span class="sr-only">Info</span>
+      <h3 class="font-semibold">Upload your invoice</h3>
+    </div>
+    <button type="button" data-dismiss-target="#toast-warning" aria-label="Close" class="ms-auto -mx-1.5 -my-1.5 bg-warning-soft text-fg-warning-strong rounded focus:ring-2 focus:ring-warning-medium p-1.5 hover:bg-warning-medium inline-flex items-center justify-center h-8 w-8">
+      <span class="sr-only">Close</span>
+      <svg class="w-4 h-4" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" viewBox="0 0 24 24"><path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18 17.94 6M18 18 6.06 6"/></svg>
+    </button>
+  </div>
+  <div class="mt-2 mb-4">
+    Upload your invoice in one of the supported formats <span class="font-medium">(PDF, JPG, PNG)</span> with a maximum file size of <span class="font-medium">5MB</span>. Ensure that all relevant details are visible for verification.
+  </div>
+    <div class="flex items-center space-x-3">
+        <button type="button" class="inline-flex items-center text-white bg-warning box-border border border-transparent hover:bg-warning-strong focus:ring-4 focus:ring-warning-medium shadow-xs font-medium leading-5 rounded-base text-xs px-3 py-1.5 focus:outline-none">
+            <svg class="w-3.5 h-3.5 me-1.5" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" viewBox="0 0 24 24"><path stroke="currentColor" stroke-width="2" d="M21 12c0 1.2-4.03 6-9 6s-9-4.8-9-6c0-1.2 4.03-6 9-6s9 4.8 9 6Z"/><path stroke="currentColor" stroke-width="2" d="M15 12a3 3 0 1 1-6 0 3 3 0 0 1 6 0Z"/></svg>
+            Upload invoice
+        </button>
+        <button type="button" data-dismiss-target="#toast-warning" class="inline-flex items-center text-fg-warning-subtle bg-transparent box-border border border-warning hover:bg-warning-strong hover:border-warning-strong hover:text-white focus:ring-4 focus:ring-warning-medium shadow-xs font-medium leading-5 rounded-base text-xs px-3 py-1.5 focus:outline-none">
+            Remind me later
+        </button>
+    </div>
+</div>
+
+
+
+<div id="toast-simple" class="flex items-center w-full max-w-sm p-4 text-body bg-neutral-primary-soft rounded-base shadow-xs border border-default" role="alert">
+    <svg class="w-5 h-5 text-fg-brand" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" viewBox="0 0 24 24"><path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="m12 18-7 3 7-18 7 18-7-3Zm0 0v-5"/></svg>
+    <div class="ms-2.5 text-sm border-s border-default ps-3.5">Message sent successfully.</div>
+    <button type="button" class="ms-auto flex items-center justify-center text-body hover:text-heading bg-transparent box-border border border-transparent hover:bg-neutral-secondary-medium focus:ring-4 focus:ring-neutral-tertiary font-medium leading-5 rounded text-sm h-8 w-8 focus:outline-none" data-dismiss-target="#toast-simple" aria-label="Close">
+        <span class="sr-only">Close</span>
+        <svg class="w-5 h-5" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" viewBox="0 0 24 24"><path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18 17.94 6M18 18 6.06 6"/></svg>
+    </button>
+</div>
+
+    </section>
+
+    <section>
+        <h1>ALERTAS:</h1>
+    <div class="flex items-start sm:items-center p-4 mb-4 text-sm text-primary-800 rounded-card bg-primary-50 border border-primary-200"
+        role="alert">
+        <svg class="w-4 h-4 me-2 shrink-0 mt-0.5 sm:mt-0" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"
+            width="24" height="24" fill="none" viewBox="0 0 24 24">
+            <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                d="M10 11h2v5m-2 0h4m-2.592-8.5h.01M21 12a9 9 0 1 1-18 0 9 9 0 0 1 18 0Z" />
+        </svg>
+        <p><span class="font-medium me-1">Info alert!</span> Change a few things up and try submitting again.</p>
+    </div>
+    <div class="flex items-start sm:items-center p-4 mb-4 text-sm text-deny-800 rounded-card bg-deny-50 border border-deny-200"
+        role="alert">
+        <svg class="w-4 h-4 me-2 shrink-0 mt-0.5 sm:mt-0" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"
+            width="24" height="24" fill="none" viewBox="0 0 24 24">
+            <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                d="M10 11h2v5m-2 0h4m-2.592-8.5h.01M21 12a9 9 0 1 1-18 0 9 9 0 0 1 18 0Z" />
+        </svg>
+        <p><span class="font-medium me-1">Danger alert!</span> Change a few things up and try submitting again.</p>
+    </div>
+    <div class="flex items-start sm:items-center p-4 mb-4 text-sm text-success-800 rounded-card bg-success-50 border border-success-200"
+        role="alert">
+        <svg class="w-4 h-4 me-2 shrink-0 mt-0.5 sm:mt-0" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"
+            width="24" height="24" fill="none" viewBox="0 0 24 24">
+            <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                d="M10 11h2v5m-2 0h4m-2.592-8.5h.01M21 12a9 9 0 1 1-18 0 9 9 0 0 1 18 0Z" />
+        </svg>
+        <p><span class="font-medium me-1">Success alert!</span> Change a few things up and try submitting again.</p>
+    </div>
+    <div class="flex items-start sm:items-center p-4 mb-4 text-sm text-warning-900 rounded-card bg-warning-50 border border-warning-200"
+        role="alert">
+        <svg class="w-4 h-4 me-2 shrink-0 mt-0.5 sm:mt-0" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"
+            width="24" height="24" fill="none" viewBox="0 0 24 24">
+            <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                d="M10 11h2v5m-2 0h4m-2.592-8.5h.01M21 12a9 9 0 1 1-18 0 9 9 0 0 1 18 0Z" />
+        </svg>
+        <p><span class="font-medium me-1">Warning alert!</span> Change a few things up and try submitting again.</p>
+    </div>
+    <div class="flex items-start sm:items-center p-4 text-sm text-text-800 rounded-card bg-background-100 border border-background-300"
+        role="alert">
+        <svg class="w-4 h-4 me-2 shrink-0 mt-0.5 sm:mt-0" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"
+            width="24" height="24" fill="none" viewBox="0 0 24 24">
+            <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                d="M10 11h2v5m-2 0h4m-2.592-8.5h.01M21 12a9 9 0 1 1-18 0 9 9 0 0 1 18 0Z" />
+        </svg>
+        <p><span class="font-medium me-1">Dark alert!</span> Change a few things up and try submitting again.</p>
+    </div>
+    </section>
+
+    <section>
+        <h1>badge:</h1>
+    <span
+        class="inline-flex items-center bg-primary-50 border border-primary-200 text-primary-800 text-xs font-medium px-1.5 py-0.5 rounded gap-1">
+        <svg aria-hidden="true" role="status" class="w-3 h-3 animate-spin text-primary-300" viewBox="0 0 100 101"
+            fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path
+                d="M100 50.5908C100 78.2051 77.6142 100.591 50 100.591C22.3858 100.591 0 78.2051 0 50.5908C0 22.9766 22.3858 0.59082 50 0.59082C77.6142 0.59082 100 22.9766 100 50.5908ZM9.08144 50.5908C9.08144 73.1895 27.4013 91.5094 50 91.5094C72.5987 91.5094 90.9186 73.1895 90.9186 50.5908C90.9186 27.9921 72.5987 9.67226 50 9.67226C27.4013 9.67226 9.08144 27.9921 9.08144 50.5908Z"
+                fill="currentColor" />
+            <path
+                d="M93.9676 39.0409C96.393 38.4038 97.8624 35.9116 97.0079 33.5539C95.2932 28.8227 92.871 24.3692 89.8167 20.348C85.8452 15.1192 80.8826 10.7238 75.2124 7.41289C69.5422 4.10194 63.2754 1.94025 56.7698 1.05124C51.7666 0.367541 46.6976 0.446843 41.7345 1.27873C39.2613 1.69328 37.813 4.19778 38.4501 6.62326C39.0873 9.04874 41.5694 10.4717 44.0505 10.1071C47.8511 9.54855 51.7191 9.52689 55.5402 10.0491C60.8642 10.7766 65.9928 12.5457 70.6331 15.2552C75.2735 17.9648 79.3347 21.5619 82.5849 25.841C84.9175 28.9121 86.7997 32.2913 88.1811 35.8758C89.083 38.2158 91.5421 39.6781 93.9676 39.0409Z"
+                fill="var(--color-primary-600)" />
+        </svg>
+        <span>2 mins ago</span>
+    </span>
+    <span
+        class="inline-flex items-center bg-background-50 border border-background-200 text-text-800 text-xs font-medium px-1.5 py-0.5 rounded gap-1">
+        <svg aria-hidden="true" role="status" class="w-3 h-3 animate-spin text-text-200"
+            viewBox="0 0 100 101" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path
+                d="M100 50.5908C100 78.2051 77.6142 100.591 50 100.591C22.3858 100.591 0 78.2051 0 50.5908C0 22.9766 22.3858 0.59082 50 0.59082C77.6142 0.59082 100 22.9766 100 50.5908ZM9.08144 50.5908C9.08144 73.1895 27.4013 91.5094 50 91.5094C72.5987 91.5094 90.9186 73.1895 90.9186 50.5908C90.9186 27.9921 72.5987 9.67226 50 9.67226C27.4013 9.67226 9.08144 27.9921 9.08144 50.5908Z"
+                fill="currentColor" />
+            <path
+                d="M93.9676 39.0409C96.393 38.4038 97.8624 35.9116 97.0079 33.5539C95.2932 28.8227 92.871 24.3692 89.8167 20.348C85.8452 15.1192 80.8826 10.7238 75.2124 7.41289C69.5422 4.10194 63.2754 1.94025 56.7698 1.05124C51.7666 0.367541 46.6976 0.446843 41.7345 1.27873C39.2613 1.69328 37.813 4.19778 38.4501 6.62326C39.0873 9.04874 41.5694 10.4717 44.0505 10.1071C47.8511 9.54855 51.7191 9.52689 55.5402 10.0491C60.8642 10.7766 65.9928 12.5457 70.6331 15.2552C75.2735 17.9648 79.3347 21.5619 82.5849 25.841C84.9175 28.9121 86.7997 32.2913 88.1811 35.8758C89.083 38.2158 91.5421 39.6781 93.9676 39.0409Z"
+                fill="var(--color-text-500)" />
+        </svg>
+        <span>2 mins ago</span>
+    </span>
+    <span
+        class="inline-flex items-center bg-background-100 border border-background-300 text-text-800 text-xs font-medium px-1.5 py-0.5 rounded gap-1">
+        <svg aria-hidden="true" role="status" class="w-3 h-3 animate-spin text-text-300"
+            viewBox="0 0 100 101" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path
+                d="M100 50.5908C100 78.2051 77.6142 100.591 50 100.591C22.3858 100.591 0 78.2051 0 50.5908C0 22.9766 22.3858 0.59082 50 0.59082C77.6142 0.59082 100 22.9766 100 50.5908ZM9.08144 50.5908C9.08144 73.1895 27.4013 91.5094 50 91.5094C72.5987 91.5094 90.9186 73.1895 90.9186 50.5908C90.9186 27.9921 72.5987 9.67226 50 9.67226C27.4013 9.67226 9.08144 27.9921 9.08144 50.5908Z"
+                fill="currentColor" />
+            <path
+                d="M93.9676 39.0409C96.393 38.4038 97.8624 35.9116 97.0079 33.5539C95.2932 28.8227 92.871 24.3692 89.8167 20.348C85.8452 15.1192 80.8826 10.7238 75.2124 7.41289C69.5422 4.10194 63.2754 1.94025 56.7698 1.05124C51.7666 0.367541 46.6976 0.446843 41.7345 1.27873C39.2613 1.69328 37.813 4.19778 38.4501 6.62326C39.0873 9.04874 41.5694 10.4717 44.0505 10.1071C47.8511 9.54855 51.7191 9.52689 55.5402 10.0491C60.8642 10.7766 65.9928 12.5457 70.6331 15.2552C75.2735 17.9648 79.3347 21.5619 82.5849 25.841C84.9175 28.9121 86.7997 32.2913 88.1811 35.8758C89.083 38.2158 91.5421 39.6781 93.9676 39.0409Z"
+                fill="var(--color-text-600)" />
+        </svg>
+        <span>2 mins ago</span>
+    </span>
+    <span
+        class="inline-flex items-center bg-deny-50 border border-deny-200 text-deny-800 text-xs font-medium px-1.5 py-0.5 rounded gap-1">
+        <svg aria-hidden="true" role="status" class="w-3 h-3 animate-spin text-deny-300" viewBox="0 0 100 101"
+            fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path
+                d="M100 50.5908C100 78.2051 77.6142 100.591 50 100.591C22.3858 100.591 0 78.2051 0 50.5908C0 22.9766 22.3858 0.59082 50 0.59082C77.6142 0.59082 100 22.9766 100 50.5908ZM9.08144 50.5908C9.08144 73.1895 27.4013 91.5094 50 91.5094C72.5987 91.5094 90.9186 73.1895 90.9186 50.5908C90.9186 27.9921 72.5987 9.67226 50 9.67226C27.4013 9.67226 9.08144 27.9921 9.08144 50.5908Z"
+                fill="currentColor" />
+            <path
+                d="M93.9676 39.0409C96.393 38.4038 97.8624 35.9116 97.0079 33.5539C95.2932 28.8227 92.871 24.3692 89.8167 20.348C85.8452 15.1192 80.8826 10.7238 75.2124 7.41289C69.5422 4.10194 63.2754 1.94025 56.7698 1.05124C51.7666 0.367541 46.6976 0.446843 41.7345 1.27873C39.2613 1.69328 37.813 4.19778 38.4501 6.62326C39.0873 9.04874 41.5694 10.4717 44.0505 10.1071C47.8511 9.54855 51.7191 9.52689 55.5402 10.0491C60.8642 10.7766 65.9928 12.5457 70.6331 15.2552C75.2735 17.9648 79.3347 21.5619 82.5849 25.841C84.9175 28.9121 86.7997 32.2913 88.1811 35.8758C89.083 38.2158 91.5421 39.6781 93.9676 39.0409Z"
+                fill="var(--color-deny-600)" />
+        </svg>
+        <span>2 mins ago</span>
+    </span>
+    <span
+        class="inline-flex items-center bg-success-50 border border-success-200 text-success-800 text-xs font-medium px-1.5 py-0.5 rounded gap-1">
+        <svg aria-hidden="true" role="status" class="w-3 h-3 animate-spin text-success-300"
+            viewBox="0 0 100 101" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path
+                d="M100 50.5908C100 78.2051 77.6142 100.591 50 100.591C22.3858 100.591 0 78.2051 0 50.5908C0 22.9766 22.3858 0.59082 50 0.59082C77.6142 0.59082 100 22.9766 100 50.5908ZM9.08144 50.5908C9.08144 73.1895 27.4013 91.5094 50 91.5094C72.5987 91.5094 90.9186 73.1895 90.9186 50.5908C90.9186 27.9921 72.5987 9.67226 50 9.67226C27.4013 9.67226 9.08144 27.9921 9.08144 50.5908Z"
+                fill="currentColor" />
+            <path
+                d="M93.9676 39.0409C96.393 38.4038 97.8624 35.9116 97.0079 33.5539C95.2932 28.8227 92.871 24.3692 89.8167 20.348C85.8452 15.1192 80.8826 10.7238 75.2124 7.41289C69.5422 4.10194 63.2754 1.94025 56.7698 1.05124C51.7666 0.367541 46.6976 0.446843 41.7345 1.27873C39.2613 1.69328 37.813 4.19778 38.4501 6.62326C39.0873 9.04874 41.5694 10.4717 44.0505 10.1071C47.8511 9.54855 51.7191 9.52689 55.5402 10.0491C60.8642 10.7766 65.9928 12.5457 70.6331 15.2552C75.2735 17.9648 79.3347 21.5619 82.5849 25.841C84.9175 28.9121 86.7997 32.2913 88.1811 35.8758C89.083 38.2158 91.5421 39.6781 93.9676 39.0409Z"
+                fill="var(--color-success-600)" />
+        </svg>
+        <span>2 mins ago</span>
+    </span>
+    <span
+        class="inline-flex items-center bg-warning-50 border border-warning-200 text-warning-900 text-xs font-medium px-1.5 py-0.5 rounded gap-1">
+        <svg aria-hidden="true" role="status" class="w-3 h-3 animate-spin text-warning-300"
+            viewBox="0 0 100 101" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path
+                d="M100 50.5908C100 78.2051 77.6142 100.591 50 100.591C22.3858 100.591 0 78.2051 0 50.5908C0 22.9766 22.3858 0.59082 50 0.59082C77.6142 0.59082 100 22.9766 100 50.5908ZM9.08144 50.5908C9.08144 73.1895 27.4013 91.5094 50 91.5094C72.5987 91.5094 90.9186 73.1895 90.9186 50.5908C90.9186 27.9921 72.5987 9.67226 50 9.67226C27.4013 9.67226 9.08144 27.9921 9.08144 50.5908Z"
+                fill="currentColor" />
+            <path
+                d="M93.9676 39.0409C96.393 38.4038 97.8624 35.9116 97.0079 33.5539C95.2932 28.8227 92.871 24.3692 89.8167 20.348C85.8452 15.1192 80.8826 10.7238 75.2124 7.41289C69.5422 4.10194 63.2754 1.94025 56.7698 1.05124C51.7666 0.367541 46.6976 0.446843 41.7345 1.27873C39.2613 1.69328 37.813 4.19778 38.4501 6.62326C39.0873 9.04874 41.5694 10.4717 44.0505 10.1071C47.8511 9.54855 51.7191 9.52689 55.5402 10.0491C60.8642 10.7766 65.9928 12.5457 70.6331 15.2552C75.2735 17.9648 79.3347 21.5619 82.5849 25.841C84.9175 28.9121 86.7997 32.2913 88.1811 35.8758C89.083 38.2158 91.5421 39.6781 93.9676 39.0409Z"
+                fill="var(--color-warning-600)" />
+        </svg>
+        <span>2 mins ago</span>
+    </span>
+</section>
+
 </body>
+
 </html>

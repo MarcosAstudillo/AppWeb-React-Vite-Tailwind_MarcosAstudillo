@@ -1,6 +1,7 @@
-@import "../fonts/BlackHanSans-Regular.ttf";
-@import "../fonts/Alan_Sans-Regular.ttf";
-@import "../fonts/CarterOne-Regular.ttf";
+/* @import "../assets/fonts/BlackHanSans-Regular.ttf";
+@import "../assets/fonts/Alan_Sans-Regular.ttf";
+@import "../assets/fonts/CarterOne-Regular.ttf"; */
+@import "tailwindcss";
 
 @theme {
 
@@ -64,6 +65,43 @@
 --color-accent-900: hsl(350, 80%, 10%);
 --color-accent-950: hsl(349, 84%, 5%);
 
+
+--color-deny-50: hsl(358, 100%, 95%);
+--color-deny-100: hsl(358, 100%, 90%);
+--color-deny-200: hsl(358, 100%, 80%);
+--color-deny-300: hsl(358, 100%, 70%);
+--color-deny-400: hsl(358, 100%, 60%);
+--color-deny-500: hsl(358, 100%, 50%);
+--color-deny-600: hsl(358, 100%, 40%);
+--color-deny-700: hsl(358, 100%, 30%);
+--color-deny-800: hsl(358, 100%, 20%);
+--color-deny-900: hsl(358, 100%, 10%);
+--color-deny-950: hsl(358, 100%, 5%);
+
+--color-warning-50: hsl(42, 100%, 95%);
+--color-warning-100: hsl(42, 100%, 90%);
+--color-warning-200: hsl(42, 100%, 80%);
+--color-warning-300: hsl(42, 100%, 70%);
+--color-warning-400: hsl(42, 100%, 60%);
+--color-warning-500: hsl(42, 100%, 50%);
+--color-warning-600: hsl(42, 100%, 40%);
+--color-warning-700: hsl(42, 100%, 30%);
+--color-warning-800: hsl(42, 100%, 20%);
+--color-warning-900: hsl(42, 100%, 10%);
+--color-warning-950: hsl(42, 100%, 5%);
+
+--color-success-50: hsl(147, 69%, 95%);
+--color-success-100: hsl(147, 69%, 90%);
+--color-success-200: hsl(147, 69%, 80%);
+--color-success-300: hsl(147, 69%, 70%);
+--color-success-400: hsl(147, 69%, 60%);
+--color-success-500: hsl(147, 69%, 50%);
+--color-success-600: hsl(147, 69%, 40%);
+--color-success-700: hsl(147, 69%, 30%);
+--color-success-800: hsl(147, 69%, 20%);
+--color-success-900: hsl(147, 69%, 10%);
+--color-success-950: hsl(147, 69%, 5%);
+
 --font-heading: "carter one", ui-sans-serif, system-ui, sans-serif;
 --font-body: "alan sans", system-ui, sans-serif;
 
@@ -82,12 +120,15 @@
   100% { opacity: 1; transform: scale(1.1) }
 }
 
+
+}
+
 @font-face {
 font-family: "Carter One";
 font-style: normal;
 font-weight: 400, 700;
 font-display: swap;
-src: url("../fonts/CarterOne-Regular.ttf") format("ttf");
+src: url("../assets/fonts/CarterOne-Regular.ttf") format("ttf");
 
 }
 
@@ -97,9 +138,7 @@ font-family: "Alan Sans";
 font-style: normal;
 font-weight: 400,700;
 font-display: swap;
-src: url("../fonts/Alan_Sans-Regular.ttf") format("ttf");
+src: url("../assets/fonts/Alan_Sans-Regular.ttf") format("ttf");
 }
 
 
-
-}
