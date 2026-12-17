@@ -1,0 +1,1 @@
+<button type="button" className="bg-primary-600 text-text-50 box-border border border-transparent hover:bg-primary-700 focus:ring-4 focus:ring-primary-300 shadow-xs font-medium leading-5 rounded-full text-sm px-4 py-2.5 focus:outline-none">Default</button>
